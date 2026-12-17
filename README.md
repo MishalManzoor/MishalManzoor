@@ -11,8 +11,6 @@
 - 🚀 I enjoy building user-friendly mobile applications.
 
 - 🌐 Building the future one app at a time.
-  
-- 💬 Ask me about **Android , Java , Kotlin**
 
 - 🌐 Let's make great apps together!
 
